@@ -1,9 +1,9 @@
 const display = document.getElementById("numero");
-const botao = document.getElementById("botao");
+const botaoIncrementar = document.getElementById("atribuir");
 const botaoLimpar = document.getElementById("limpar");
+const botaoDiminuir = document.getElementById("subtrair");
 const input1 = document.getElementById("num1");
 const input2 = document.getElementById("num2");
-
 const botaoSomar = document.getElementById("somar");
 const display2 = document.getElementById("resultado");
 
@@ -11,7 +11,7 @@ const display2 = document.getElementById("resultado");
 
 let contador = 0;
 
-botao.addEventListener("click", () => {
+botaoIncrementar.addEventListener("click", () => {
     contador++;
     display.innerText = contador;
     console.log(contador);
@@ -23,6 +23,12 @@ botaoLimpar.addEventListener("click", () => {
     display.innerText = contador;
     console.log(contador);
 });
+
+botaoDiminuir.addEventListener("click", () => {
+    contador--;
+    display.innerText = contador;
+    console.log(contador);
+})
 
 // contador = 0; com apena 1 = ele atribui um valor.
 // contador == 0; aqui ele compara.
